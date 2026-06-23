@@ -1,0 +1,17 @@
+@media screen and (max-width: 1920px){
+    body{
+        background-color: bisque;
+    }
+}
+
+@media screen and (max-width: 1280px){
+    body{
+        background-color: lightcoral;
+    }
+}
+
+@media screen and (max-width: 800px){
+    body{
+        background-color: rgb(133, 190, 255);
+    }
+}
